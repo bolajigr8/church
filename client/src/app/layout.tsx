@@ -6,7 +6,7 @@ import { Providers } from '@/providers/Provider'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'MultipliChurch',
+  title: 'Church',
   description: 'Multi-church member management',
 }
 
